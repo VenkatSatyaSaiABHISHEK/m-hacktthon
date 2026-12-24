@@ -1,0 +1,53 @@
+{
+    "project": "MarsShotX",
+    "version": "1.0.0",
+    "classes": [
+        "glioma",
+        "meningioma",
+        "notumor",
+        "pituitary"
+    ],
+    "num_classes": 4,
+    "models": {
+        "resnet18": {
+            "architecture": "resnet18",
+            "file": "resnet18.pth",
+            "image_size": 224,
+            "resize": "direct",
+            "weight": 0.3
+        },
+        "efficientnet_b0": {
+            "architecture": "efficientnet_b0",
+            "file": "efficientnet_b0.pth",
+            "image_size": 320,
+            "resize": "aspect_ratio_padding",
+            "weight": 0.7
+        }
+    },
+    "normalization": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    },
+    "dataset": {
+        "source": "Official MarsShotX Dataset",
+        "training_images": 3534,
+        "validation_images": 757,
+        "testing_images": 758,
+        "external_mri_training_data": false,
+        "imagenet_pretrained": true
+    },
+    "limitations": {
+        "clinically_validated": false,
+        "confidence_calibrated": false,
+        "external_generalization_verified": false,
+        "specialist_review_required": true
+    }
+}

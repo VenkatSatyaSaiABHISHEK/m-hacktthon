@@ -1,0 +1,1 @@
+"""MarsShotX API routers."""

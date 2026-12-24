@@ -1,0 +1,10 @@
+# Cloudflare Zero Trust Tunnel Ingress Reference
+# Configure these hostnames in Cloudflare Zero Trust -> Tunnels -> Public Hostname
+# Do NOT expose Redis (6379), Ollama (11434), or internal worker ports.
+
+ingress:
+  - hostname: aavshikar.yourdomain.com
+    service: http://frontend:3000
+  - hostname: api.aavshikar.yourdomain.com
+    service: http://backend:8001
+  - service: http_status:404

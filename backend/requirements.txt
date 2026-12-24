@@ -1,0 +1,33 @@
+# MarsShotX Backend Dependencies
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.18
+slowapi>=0.1.9
+
+# Machine Learning & Explainability
+torch>=2.5.0
+torchvision>=0.20.0
+numpy>=2.0.0
+pillow>=11.0.0
+opencv-python>=4.10.0
+grad-cam>=1.5.4
+
+# Multi-Agent AI (Google ADK + Ollama via LiteLLM)
+google-adk>=1.0.0
+litellm>=1.60.0
+
+# Database, Auth, Storage, Jobs, Notifications, PDF
+supabase>=2.10.0
+cryptography>=43
+PyJWT>=2.10.0
+redis>=5.2.0
+rq>=2.1.0
+resend>=2.5.0
+reportlab>=4.2.5
+httpx>=0.28.0
+
+# Testing
+pytest>=8.3.0

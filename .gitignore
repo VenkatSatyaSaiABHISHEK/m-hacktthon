@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local Storage & Temp Runs
+backend/storage/
+test-run-*/
+
+# Raw MRI Datasets & Test Images (avoid copyright / repo bloat)
+Mars-Shot-X-Dataset-/
+MRI Test Images/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/public/ocr/
+
+# OS
+.DS_Store
+Thumbs.db

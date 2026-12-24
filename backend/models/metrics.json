@@ -1,0 +1,35 @@
+{
+    "test_accuracy": 0.9934036939313984,
+    "macro_precision": 0.9920130803999452,
+    "macro_recall": 0.9937122481092331,
+    "macro_f1": 0.9928011711013519,
+    "correct_predictions": 753,
+    "incorrect_predictions": 5,
+    "confusion_matrix": [
+        [
+            197,
+            1,
+            0,
+            0
+        ],
+        [
+            0,
+            195,
+            4,
+            0
+        ],
+        [
+            0,
+            0,
+            145,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            216
+        ]
+    ],
+    "tumour_predicted_as_notumor": 4
+}
